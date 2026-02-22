@@ -1,0 +1,41 @@
+{{#section "styles"}}
+  <style>
+    .tag { display: inline-block; border: 1px solid #ddd; padding: 2px 8px; margin: 3px; border-radius: 999px; }
+  </style>
+{{/section}}
+
+<h2>Resume</h2>
+
+<div style="padding: 15px; border: 1px solid #ddd; margin-bottom: 15px;">
+  <h3>About</h3>
+  <p><strong>{{resume.name}}</strong></p>
+  <p>{{resume.title}}</p>
+  <p style="color: gray;">{{resume.location}}</p>
+  <p>{{resume.summary}}</p>
+
+  {{#if resume.openToWork}}
+    <p style="color: green;">Open to work</p>
+  {{else}}
+    <p style="color: gray;">Not open to work</p>
+  {{/if}}
+</div>
+
+<div style="padding: 15px; border: 1px solid #ddd; margin-bottom: 15px;">
+  <h3>Skills</h3>
+  {{#each resume.skills}}
+    <span class="tag">{{this}}</span>
+  {{/each}}
+</div>
+
+{{> education}}
+{{> professional}}
+{{> volunteer}}
+
+{{#section "sidebar"}}
+  <div style="max-width: 900px; margin: 0 auto; padding: 15px;">
+    <h3>Contact</h3>
+    <p>Email: {{resume.email}}</p>
+    <p>Phone: {{resume.phone}}</p>
+    <p>LinkedIn: {{resume.linkedin}}</p>
+  </div>
+{{/section}}

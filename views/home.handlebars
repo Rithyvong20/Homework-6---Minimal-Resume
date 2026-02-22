@@ -1,0 +1,16 @@
+{{#section "styles"}}
+  <style>
+    .box { padding: 15px; border: 1px solid #ccc; margin-top: 20px; }
+  </style>
+{{/section}}
+
+<div class="box">
+  <h2>Home</h2>
+  <p>Hi, I'm {{resume.name}}.</p>
+
+  {{#if resume.openToWork}}
+    <p style="color: green;">Open to work</p>
+  {{/if}}
+
+  <p><a href="/resume">Go to Resume Page</a></p>
+</div>

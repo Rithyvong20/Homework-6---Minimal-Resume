@@ -1,0 +1,18 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{{pageTitle}}</title>
+    {{{_sections.styles}}}
+  </head>
+
+  <body>
+    {{> header}}
+    <main style="max-width: 900px; margin: 0 auto; padding: 20px;">
+      {{{body}}}
+    </main>
+    {{{_sections.sidebar}}}
+    {{> footer}}
+  </body>
+</html>

@@ -1,0 +1,23 @@
+<header style="background-color: #333; color: white; padding: 20px;">
+
+  <h1>{{pageTitle}}</h1>
+
+  <nav style="margin-top: 10px;">
+    {{#if isHomePage}}
+      <a href="/" style="color: white; margin-right: 15px; text-decoration: none; border-bottom: 3px solid white; padding-bottom: 5px; font-weight: bold;">
+        🏠 Home
+      </a>
+      <a href="/resume" style="color: white; text-decoration: none;">
+        📄 Resume
+      </a>
+    {{else}}
+      <a href="/" style="color: white; margin-right: 15px; text-decoration: none;">
+        🏠 Home
+      </a>
+      <a href="/resume" style="color: white; text-decoration: none; border-bottom: 3px solid white; padding-bottom: 5px; font-weight: bold;">
+        📄 Resume
+      </a>
+    {{/if}}
+  </nav>
+
+</header>

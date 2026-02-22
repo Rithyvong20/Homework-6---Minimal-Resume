@@ -1,0 +1,18 @@
+<div style="padding: 15px; border: 1px solid #ddd; margin-bottom: 15px;">
+  <h3>Education</h3>
+
+  {{#if hasEducation}}
+    {{#each resume.education}}
+      <p><strong>{{this.school}}</strong></p>
+      <p>{{this.program}}</p>
+      <ul>
+        {{#each this.notes}}
+          <li>{{this}}</li>
+        {{/each}}
+      </ul>
+      <hr />
+    {{/each}}
+  {{else}}
+    <p>No education added.</p>
+  {{/if}}
+</div>

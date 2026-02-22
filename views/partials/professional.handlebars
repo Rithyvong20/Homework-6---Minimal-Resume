@@ -1,0 +1,18 @@
+<div style="padding: 15px; border: 1px solid #ddd; margin-bottom: 15px;">
+  <h3>Professional Experience</h3>
+
+  {{#if hasProfessional}}
+    {{#each resume.professional}}
+      <p><strong>{{this.role}}</strong> - {{this.org}}</p>
+      <p style="color: gray;">{{this.dates}}</p>
+      <ul>
+        {{#each this.bullets}}
+          <li>{{this}}</li>
+        {{/each}}
+      </ul>
+      <hr />
+    {{/each}}
+  {{else}}
+    <p>No professional experience added.</p>
+  {{/if}}
+</div>
